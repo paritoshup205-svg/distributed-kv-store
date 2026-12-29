@@ -1,0 +1,5 @@
+out/
+*.log
+*.class
+.DS_Store
+.vscode/
