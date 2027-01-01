@@ -1,4 +1,4 @@
-# Fault-Tolerant Distributed Key-Value Store
+# Distributed Key-Value Store
 
 A Java-based distributed key-value storage engine designed to explore the fundamentals of distributed systems.
 
@@ -24,4 +24,9 @@ The goal of this project is to understand how multiple storage nodes can work to
 
 ## Development Status
 
-Project initialization and architecture exploration.
+Work in progress.
+
+- [x] Consistent hash ring with virtual nodes (thread-safe)
+- [ ] TCP communication between nodes
+- [ ] Replication and quorum reads/writes
+- [ ] Write-Ahead Log and crash recovery
